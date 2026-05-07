@@ -1,16 +1,63 @@
-# React + Vite
+# Clase React - Dragon Ball App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación de React creada con Vite que permite explorar personajes del universo de Dragon Ball utilizando la [Dragon Ball API](https://dragonball-api.com/).
 
-Currently, two official plugins are available:
+## 🚀 Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Explorador de Personajes:** Listado de personajes con imágenes y detalles básicos.
+- **Paginación:** Navegación fluida a través de las diferentes páginas de la API.
+- **Detalle de Personaje:** Información extendida de cada guerrero.
+- **Formulario de Contacto:** Sección para enviar mensajes (integrado con el servidor local).
+- **Backend Simple:** Un servidor Node.js básico para gestionar datos de contacto.
 
-## React Compiler
+## 🛠️ Tecnologías
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- **Frontend:**
+  - React 19
+  - Vite
+  - React Router DOM v5
+  - SweetAlert2 (para notificaciones)
+  - CSS3 (Diseño responsivo)
+- **Backend:**
+  - Node.js (Servidor HTTP nativo)
 
-## Expanding the ESLint configuration
+## 📦 Instalación y Configuración
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Requisitos previos
+- Node.js instalado (versión recomendada LTS).
+
+### Pasos
+
+1. **Clonar el repositorio o descargar los archivos.**
+2. **Instalar las dependencias del frontend:**
+   ```bash
+   npm install
+   ```
+
+## 🏃 Ejecución
+
+### 1. Iniciar el Frontend (Vite)
+```bash
+npm run dev
+```
+La aplicación estará disponible en `http://localhost:5173`.
+
+### 2. Iniciar el Servidor Backend
+En una terminal aparte, navega a la carpeta `servidor` y ejecuta:
+```bash
+node servidor/server.js
+```
+El servidor escuchará en `http://localhost:3001`.
+
+## 📂 Estructura del Proyecto
+
+- `src/`: Contiene el código fuente de React.
+  - `componentes/`: Componentes reutilizables como Tarjeta, Menú y Paginación.
+  - `páginas/`: Componentes de página (Inicio, Contacto, Blog, Detalle).
+  - `data/`: Archivos de datos locales.
+  - `utils/`: Utilidades de almacenamiento y llamadas API.
+- `servidor/`: Backend simple en Node.js.
+- `public/`: Activos estáticos.
+
+---
+Proyecto desarrollado como parte de la Clase de React.
